@@ -1,6 +1,12 @@
 name: Update Road Restrictions Hourly
 
 on:
+  push:
+    branches: ["main"]
+    paths:
+      - "tools/data-prep/manual_restrictions.json"
+      - "tools/data-prep/update_restrictions.py"
+      - ".github/workflows/update-restrictions.yml"
   schedule:
     # Runs every hour at minute 0 (UTC)
     - cron: "0 * * * *"
