@@ -1,1 +1,2207 @@
-[]
+[
+  {
+    "id": "osm-way-4352937",
+    "type": "CLOSED",
+    "street": "Курганівська вулиця",
+    "lat": 50.420446,
+    "lon": 30.550119,
+    "radiusM": 120,
+    "reason": "OSM: no @ snow"
+  },
+  {
+    "id": "osm-way-4357022",
+    "type": "CLOSED",
+    "street": "Ольгинська вулиця",
+    "lat": 50.447155,
+    "lon": 30.528419,
+    "radiusM": 120,
+    "reason": "OSM: no @ snow"
+  },
+  {
+    "id": "osm-way-4423500",
+    "type": "CLOSED",
+    "street": "Гаванна вулиця",
+    "lat": 46.486088,
+    "lon": 30.735969,
+    "radiusM": 120,
+    "reason": "OSM: private @ (Sa - Su)",
+    "schedule": {
+      "days": [
+        6,
+        7
+      ],
+      "from": "00:00",
+      "to": "23:59"
+    }
+  },
+  {
+    "id": "osm-way-26501972",
+    "type": "CLOSED",
+    "street": "Театральний провулок",
+    "lat": 46.48591,
+    "lon": 30.741067,
+    "radiusM": 120,
+    "reason": "OSM: private @ (Sa - Su)",
+    "schedule": {
+      "days": [
+        6,
+        7
+      ],
+      "from": "00:00",
+      "to": "23:59"
+    }
+  },
+  {
+    "id": "osm-way-26501976",
+    "type": "CLOSED",
+    "street": "Воронцовський провулок",
+    "lat": 46.488841,
+    "lon": 30.739135,
+    "radiusM": 120,
+    "reason": "OSM: private @ (Sa - Su)",
+    "schedule": {
+      "days": [
+        6,
+        7
+      ],
+      "from": "00:00",
+      "to": "23:59"
+    }
+  },
+  {
+    "id": "osm-way-26518157",
+    "type": "CLOSED",
+    "street": "Європейська вулиця",
+    "lat": 46.483376,
+    "lon": 30.738748,
+    "radiusM": 120,
+    "reason": "OSM: private @ (Sa - Su)",
+    "schedule": {
+      "days": [
+        6,
+        7
+      ],
+      "from": "00:00",
+      "to": "23:59"
+    }
+  },
+  {
+    "id": "osm-way-27837009",
+    "type": "CLOSED",
+    "street": "Олегівська вулиця",
+    "lat": 50.464996,
+    "lon": 30.506964,
+    "radiusM": 120,
+    "reason": "OSM: no @ snow"
+  },
+  {
+    "id": "osm-way-28849730",
+    "type": "CLOSED",
+    "street": "Ланжеронівська вулиця",
+    "lat": 46.48518,
+    "lon": 30.73752,
+    "radiusM": 120,
+    "reason": "OSM: private @ (Sa - Su)",
+    "schedule": {
+      "days": [
+        6,
+        7
+      ],
+      "from": "00:00",
+      "to": "23:59"
+    }
+  },
+  {
+    "id": "osm-way-29378126",
+    "type": "CLOSED",
+    "street": "Печерський узвіз",
+    "lat": 50.436038,
+    "lon": 30.535467,
+    "radiusM": 120,
+    "reason": "OSM: no @ snow"
+  },
+  {
+    "id": "osm-way-30170840",
+    "type": "CLOSED",
+    "street": "Калічанська площа",
+    "lat": 49.23409,
+    "lon": 28.458341,
+    "radiusM": 120,
+    "reason": "OSM: destination @ (06:00-22:00)",
+    "schedule": {
+      "days": [],
+      "from": "06:00",
+      "to": "22:00"
+    }
+  },
+  {
+    "id": "osm-way-30601200",
+    "type": "CLOSED",
+    "street": "Обмеження за розкладом",
+    "lat": 50.425073,
+    "lon": 30.567866,
+    "radiusM": 120,
+    "reason": "OSM: no @ (07:00-10:00,17:30-20:00)",
+    "schedule": {
+      "days": [],
+      "from": "07:00",
+      "to": "10:00"
+    }
+  },
+  {
+    "id": "osm-way-30746240",
+    "type": "REVERSIBLE_ONEWAY",
+    "street": "Паркова дорога",
+    "lat": 50.452361,
+    "lon": 30.53505,
+    "radiusM": 120,
+    "reason": "OSM: yes @ (Mo-Fr 17:00-20:00; PH off); -1 @ (Mo-Fr 07:00-11:00; PH off)",
+    "schedule": {
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "from": "17:00",
+      "to": "20:00"
+    }
+  },
+  {
+    "id": "osm-way-38074163",
+    "type": "CLOSED",
+    "street": "Рішельєвська вулиця",
+    "lat": 46.48367,
+    "lon": 30.740934,
+    "radiusM": 120,
+    "reason": "OSM: private @ (Sa - Su)",
+    "schedule": {
+      "days": [
+        6,
+        7
+      ],
+      "from": "00:00",
+      "to": "23:59"
+    }
+  },
+  {
+    "id": "osm-way-39450450",
+    "type": "REVERSIBLE_ONEWAY",
+    "street": "Камʼянецька вулиця",
+    "lat": 49.423803,
+    "lon": 26.977952,
+    "radiusM": 120,
+    "reason": "OSM: yes @ (06:00-22:00)",
+    "schedule": {
+      "days": [],
+      "from": "06:00",
+      "to": "22:00"
+    }
+  },
+  {
+    "id": "osm-way-51048978",
+    "type": "CLOSED",
+    "street": "Соляна вулиця",
+    "lat": 50.468368,
+    "lon": 30.489691,
+    "radiusM": 120,
+    "reason": "OSM: no @ snow"
+  },
+  {
+    "id": "osm-way-55903373",
+    "type": "CLOSED",
+    "street": "Ланжеронівська вулиця",
+    "lat": 46.484867,
+    "lon": 30.742209,
+    "radiusM": 120,
+    "reason": "OSM: private @ (Sa - Su)",
+    "schedule": {
+      "days": [
+        6,
+        7
+      ],
+      "from": "00:00",
+      "to": "23:59"
+    }
+  },
+  {
+    "id": "osm-way-55903376",
+    "type": "CLOSED",
+    "street": "Європейська вулиця",
+    "lat": 46.486051,
+    "lon": 30.739113,
+    "radiusM": 120,
+    "reason": "OSM: private @ (Sa - Su)",
+    "schedule": {
+      "days": [
+        6,
+        7
+      ],
+      "from": "00:00",
+      "to": "23:59"
+    }
+  },
+  {
+    "id": "osm-way-56002679",
+    "type": "CLOSED",
+    "street": "Європейська площа",
+    "lat": 46.487449,
+    "lon": 30.739335,
+    "radiusM": 120,
+    "reason": "OSM: private @ (Sa - Su)",
+    "schedule": {
+      "days": [
+        6,
+        7
+      ],
+      "from": "00:00",
+      "to": "23:59"
+    }
+  },
+  {
+    "id": "osm-way-93097669",
+    "type": "REVERSIBLE_ONEWAY",
+    "street": "вулиця Андрія Новака",
+    "lat": 48.44097,
+    "lon": 22.728791,
+    "radiusM": 120,
+    "reason": "OSM: no @ (00:00-08:00,18:00-24:00)",
+    "schedule": {
+      "days": [],
+      "from": "00:00",
+      "to": "08:00"
+    }
+  },
+  {
+    "id": "osm-way-103616273",
+    "type": "CLOSED",
+    "street": "Італійська вулиця",
+    "lat": 46.484346,
+    "lon": 30.743144,
+    "radiusM": 120,
+    "reason": "OSM: private @ (Sa - Su)",
+    "schedule": {
+      "days": [
+        6,
+        7
+      ],
+      "from": "00:00",
+      "to": "23:59"
+    }
+  },
+  {
+    "id": "osm-way-106873203",
+    "type": "REVERSIBLE_ONEWAY",
+    "street": "Паркова вулиця",
+    "lat": 48.726706,
+    "lon": 37.598372,
+    "radiusM": 120,
+    "reason": "OSM: yes @ (08:00-15:00)",
+    "schedule": {
+      "days": [],
+      "from": "08:00",
+      "to": "15:00"
+    }
+  },
+  {
+    "id": "osm-way-130279874",
+    "type": "REVERSIBLE_ONEWAY",
+    "street": "алея Магдебурзького права",
+    "lat": 50.452377,
+    "lon": 30.534446,
+    "radiusM": 120,
+    "reason": "OSM: yes @ (Mo-Fr 17:00-20:00; PH off); -1 @ (Mo-Fr 07:00-11:00; PH off)",
+    "schedule": {
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "from": "17:00",
+      "to": "20:00"
+    }
+  },
+  {
+    "id": "osm-way-150548614",
+    "type": "REVERSIBLE_ONEWAY",
+    "street": "вулиця Христофора Колумба",
+    "lat": 49.836727,
+    "lon": 24.069228,
+    "radiusM": 120,
+    "reason": "OSM: yes @ (23:00-14:00); -1 @ (14:00 - 23:00)",
+    "schedule": {
+      "days": [],
+      "from": "23:00",
+      "to": "14:00"
+    }
+  },
+  {
+    "id": "osm-way-150741087",
+    "type": "CLOSED",
+    "street": "Соборна вулиця",
+    "lat": 49.233819,
+    "lon": 28.463832,
+    "radiusM": 120,
+    "reason": "OSM: destination @ (06:00-22:00)",
+    "schedule": {
+      "days": [],
+      "from": "06:00",
+      "to": "22:00"
+    }
+  },
+  {
+    "id": "osm-way-153326244",
+    "type": "REVERSIBLE_ONEWAY",
+    "street": "вулиця Адама Міцкевича",
+    "lat": 49.352257,
+    "lon": 23.501812,
+    "radiusM": 120,
+    "reason": "OSM: no @ 18:00-08:00",
+    "schedule": {
+      "days": [],
+      "from": "18:00",
+      "to": "08:00"
+    }
+  },
+  {
+    "id": "osm-way-156466388",
+    "type": "CLOSED",
+    "street": "Європейська вулиця",
+    "lat": 46.487571,
+    "lon": 30.740168,
+    "radiusM": 120,
+    "reason": "OSM: private @ (Sa - Su)",
+    "schedule": {
+      "days": [
+        6,
+        7
+      ],
+      "from": "00:00",
+      "to": "23:59"
+    }
+  },
+  {
+    "id": "osm-way-158195497",
+    "type": "CLOSED",
+    "street": "Дніпровський узвіз",
+    "lat": 50.435712,
+    "lon": 30.562805,
+    "radiusM": 120,
+    "reason": "OSM: no @ (Mo-Fr 17:00-20:00; PH off)",
+    "schedule": {
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "from": "17:00",
+      "to": "20:00"
+    }
+  },
+  {
+    "id": "osm-way-161907465",
+    "type": "CLOSED",
+    "street": "вулиця Гоголя",
+    "lat": 47.811408,
+    "lon": 35.188,
+    "radiusM": 120,
+    "reason": "OSM: no @ (Tu-Su 06:00-16:00)",
+    "schedule": {
+      "days": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "from": "06:00",
+      "to": "16:00"
+    }
+  },
+  {
+    "id": "osm-way-163285960",
+    "type": "CLOSED",
+    "street": "Гаванна вулиця",
+    "lat": 46.484712,
+    "lon": 30.735794,
+    "radiusM": 120,
+    "reason": "OSM: private @ (Sa - Su)",
+    "schedule": {
+      "days": [
+        6,
+        7
+      ],
+      "from": "00:00",
+      "to": "23:59"
+    }
+  },
+  {
+    "id": "osm-way-163285972",
+    "type": "CLOSED",
+    "street": "Європейська площа",
+    "lat": 46.487262,
+    "lon": 30.739018,
+    "radiusM": 120,
+    "reason": "OSM: private @ (Sa - Su)",
+    "schedule": {
+      "days": [
+        6,
+        7
+      ],
+      "from": "00:00",
+      "to": "23:59"
+    }
+  },
+  {
+    "id": "osm-way-163285973",
+    "type": "CLOSED",
+    "street": "Європейська вулиця",
+    "lat": 46.484599,
+    "lon": 30.738915,
+    "radiusM": 120,
+    "reason": "OSM: private @ (Sa - Su)",
+    "schedule": {
+      "days": [
+        6,
+        7
+      ],
+      "from": "00:00",
+      "to": "23:59"
+    }
+  },
+  {
+    "id": "osm-way-179942663",
+    "type": "REVERSIBLE_ONEWAY",
+    "street": "Дніпровський узвіз",
+    "lat": 50.439483,
+    "lon": 30.558402,
+    "radiusM": 120,
+    "reason": "OSM: yes @ (Mo-Fr 17:00-20:00; PH off); -1 @ (Mo-Fr 07:00-11:00; PH off)",
+    "schedule": {
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "from": "17:00",
+      "to": "20:00"
+    }
+  },
+  {
+    "id": "osm-way-179942665",
+    "type": "REVERSIBLE_ONEWAY",
+    "street": "площа Андрія Первозваного",
+    "lat": 50.442961,
+    "lon": 30.552275,
+    "radiusM": 120,
+    "reason": "OSM: yes @ (Mo-Fr 17:00-20:00; PH off); -1 @ (Mo-Fr 07:00-10:00; PH off)",
+    "schedule": {
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "from": "17:00",
+      "to": "20:00"
+    }
+  },
+  {
+    "id": "osm-way-211437409",
+    "type": "REVERSIBLE_ONEWAY",
+    "street": "вулиця Свободи",
+    "lat": 51.869262,
+    "lon": 33.469107,
+    "radiusM": 120,
+    "reason": "OSM: yes @ (06:00-17:00)",
+    "schedule": {
+      "days": [],
+      "from": "06:00",
+      "to": "17:00"
+    }
+  },
+  {
+    "id": "osm-way-225603639",
+    "type": "REVERSIBLE_ONEWAY",
+    "street": "вулиця Тараса Бобанича «Хаммера»",
+    "lat": 49.842802,
+    "lon": 24.040925,
+    "radiusM": 120,
+    "reason": "OSM: yes @ (Sa-Su 08:00-17:00)",
+    "schedule": {
+      "days": [
+        6,
+        7
+      ],
+      "from": "08:00",
+      "to": "17:00"
+    }
+  },
+  {
+    "id": "osm-way-229086357",
+    "type": "CLOSED",
+    "street": "Обмеження за розкладом",
+    "lat": 47.904944,
+    "lon": 25.253998,
+    "radiusM": 120,
+    "reason": "OSM: no @ (Nov-Mar)"
+  },
+  {
+    "id": "osm-way-229086361",
+    "type": "CLOSED",
+    "street": "Обмеження за розкладом",
+    "lat": 47.899618,
+    "lon": 25.253097,
+    "radiusM": 120,
+    "reason": "OSM: no @ (Nov-Mar)"
+  },
+  {
+    "id": "osm-way-231138000",
+    "type": "CLOSED",
+    "street": "Обмеження за розкладом",
+    "lat": 48.303741,
+    "lon": 35.251143,
+    "radiusM": 120,
+    "reason": "OSM: no@flood"
+  },
+  {
+    "id": "osm-way-261098742",
+    "type": "REVERSIBLE_ONEWAY",
+    "street": "алея Магдебурзького права",
+    "lat": 50.450791,
+    "lon": 30.529537,
+    "radiusM": 120,
+    "reason": "OSM: yes @ (Mo-Fr 17:00-20:00; PH off); -1 @ (Mo-Fr 07:00-11:00; PH off)",
+    "schedule": {
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "from": "17:00",
+      "to": "20:00"
+    }
+  },
+  {
+    "id": "osm-way-276796041",
+    "type": "CLOSED",
+    "street": "Обмеження за розкладом",
+    "lat": 50.436149,
+    "lon": 30.562792,
+    "radiusM": 120,
+    "reason": "OSM: no @ (Mo-Fr 17:00-21:00; PH off)",
+    "schedule": {
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "from": "17:00",
+      "to": "21:00"
+    }
+  },
+  {
+    "id": "osm-way-289854582",
+    "type": "CLOSED",
+    "street": "Кловський узвіз",
+    "lat": 50.437429,
+    "lon": 30.538616,
+    "radiusM": 120,
+    "reason": "OSM: no @ snow"
+  },
+  {
+    "id": "osm-way-289854798",
+    "type": "CLOSED",
+    "street": "Новонаводницька вулиця",
+    "lat": 50.429171,
+    "lon": 30.559382,
+    "radiusM": 120,
+    "reason": "OSM: no @ snow"
+  },
+  {
+    "id": "osm-way-290141435",
+    "type": "CLOSED",
+    "street": "вулиця Авіаконструктора Ігоря Сікорського",
+    "lat": 50.465258,
+    "lon": 30.427894,
+    "radiusM": 120,
+    "reason": "OSM: no @ snow"
+  },
+  {
+    "id": "osm-way-295403085",
+    "type": "CLOSED",
+    "street": "вулиця Ярослава Мудрого",
+    "lat": 50.293311,
+    "lon": 26.857348,
+    "radiusM": 120,
+    "reason": "OSM: no @ (Tu-Su 08:00-14:00)",
+    "schedule": {
+      "days": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "from": "08:00",
+      "to": "14:00"
+    }
+  },
+  {
+    "id": "osm-way-296257022",
+    "type": "CLOSED",
+    "street": "Обмеження за розкладом",
+    "lat": 47.979258,
+    "lon": 25.266821,
+    "radiusM": 120,
+    "reason": "OSM: no @ (Nov-Mar)"
+  },
+  {
+    "id": "osm-way-304095771",
+    "type": "REVERSIBLE_ONEWAY",
+    "street": "вулиця Андрія Новака",
+    "lat": 48.442517,
+    "lon": 22.726347,
+    "radiusM": 120,
+    "reason": "OSM: no @ (00:00-08:00,18:00-24:00)",
+    "schedule": {
+      "days": [],
+      "from": "00:00",
+      "to": "08:00"
+    }
+  },
+  {
+    "id": "osm-way-323881405",
+    "type": "CLOSED",
+    "street": "Обмеження за розкладом",
+    "lat": 48.465386,
+    "lon": 35.052001,
+    "radiusM": 120,
+    "reason": "OSM: yes @ (Mo-Su 08:00-21:00)",
+    "schedule": {
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "from": "08:00",
+      "to": "21:00"
+    }
+  },
+  {
+    "id": "osm-way-323881407",
+    "type": "CLOSED",
+    "street": "Обмеження за розкладом",
+    "lat": 48.465057,
+    "lon": 35.051209,
+    "radiusM": 120,
+    "reason": "OSM: yes @ (Mo-Su 08:00-22:00)",
+    "schedule": {
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "from": "08:00",
+      "to": "22:00"
+    }
+  },
+  {
+    "id": "osm-way-352401430",
+    "type": "REVERSIBLE_ONEWAY",
+    "street": "вулиця Тараса Бобанича «Хаммера»",
+    "lat": 49.840995,
+    "lon": 24.039721,
+    "radiusM": 120,
+    "reason": "OSM: yes @ (Sa-Su 08:00-17:00)",
+    "schedule": {
+      "days": [
+        6,
+        7
+      ],
+      "from": "08:00",
+      "to": "17:00"
+    }
+  },
+  {
+    "id": "osm-way-352401432",
+    "type": "REVERSIBLE_ONEWAY",
+    "street": "вулиця Тараса Бобанича «Хаммера»",
+    "lat": 49.841925,
+    "lon": 24.040333,
+    "radiusM": 120,
+    "reason": "OSM: yes @ (Sa-Su 08:00-17:00)",
+    "schedule": {
+      "days": [
+        6,
+        7
+      ],
+      "from": "08:00",
+      "to": "17:00"
+    }
+  },
+  {
+    "id": "osm-way-365778678",
+    "type": "CLOSED",
+    "street": "Дерибасівська вулиця",
+    "lat": 46.48393,
+    "lon": 30.741106,
+    "radiusM": 120,
+    "reason": "OSM: private @ (Sa - Su)",
+    "schedule": {
+      "days": [
+        6,
+        7
+      ],
+      "from": "00:00",
+      "to": "23:59"
+    }
+  },
+  {
+    "id": "osm-way-370170210",
+    "type": "REVERSIBLE_ONEWAY",
+    "street": "вулиця Леоніда Перфецького",
+    "lat": 49.814071,
+    "lon": 23.989057,
+    "radiusM": 120,
+    "reason": "OSM: no @ (18:00-09:00)",
+    "schedule": {
+      "days": [],
+      "from": "18:00",
+      "to": "09:00"
+    }
+  },
+  {
+    "id": "osm-way-386985459",
+    "type": "CLOSED",
+    "street": "Ланжеронівська вулиця",
+    "lat": 46.484768,
+    "lon": 30.743925,
+    "radiusM": 120,
+    "reason": "OSM: private @ (Sa - Su)",
+    "schedule": {
+      "days": [
+        6,
+        7
+      ],
+      "from": "00:00",
+      "to": "23:59"
+    }
+  },
+  {
+    "id": "osm-way-386985460",
+    "type": "CLOSED",
+    "street": "Ланжеронівська вулиця",
+    "lat": 46.485004,
+    "lon": 30.74001,
+    "radiusM": 120,
+    "reason": "OSM: private @ (Sa - Su)",
+    "schedule": {
+      "days": [
+        6,
+        7
+      ],
+      "from": "00:00",
+      "to": "23:59"
+    }
+  },
+  {
+    "id": "osm-way-399128212",
+    "type": "CLOSED",
+    "street": "Обмеження за розкладом",
+    "lat": 48.24537,
+    "lon": 22.445081,
+    "radiusM": 120,
+    "reason": "OSM: no @ (19.00-07:00)"
+  },
+  {
+    "id": "osm-way-400802238",
+    "type": "CLOSED",
+    "street": "Обмеження за розкладом",
+    "lat": 47.930581,
+    "lon": 25.242013,
+    "radiusM": 120,
+    "reason": "OSM: no @ (Nov-Mar)"
+  },
+  {
+    "id": "osm-way-400802239",
+    "type": "CLOSED",
+    "street": "Обмеження за розкладом",
+    "lat": 47.91832,
+    "lon": 25.251524,
+    "radiusM": 120,
+    "reason": "OSM: no @ (Nov-Mar)"
+  },
+  {
+    "id": "osm-way-401104331",
+    "type": "CLOSED",
+    "street": "Обмеження за розкладом",
+    "lat": 47.910653,
+    "lon": 25.252239,
+    "radiusM": 120,
+    "reason": "OSM: no @ (Nov-Mar)"
+  },
+  {
+    "id": "osm-way-401104332",
+    "type": "CLOSED",
+    "street": "Обмеження за розкладом",
+    "lat": 47.907372,
+    "lon": 25.253919,
+    "radiusM": 120,
+    "reason": "OSM: no @ (Nov-Mar)"
+  },
+  {
+    "id": "osm-way-401681604",
+    "type": "CLOSED",
+    "street": "Обмеження за розкладом",
+    "lat": 47.926438,
+    "lon": 25.247841,
+    "radiusM": 120,
+    "reason": "OSM: no @ (Nov-Mar)"
+  },
+  {
+    "id": "osm-way-401681607",
+    "type": "CLOSED",
+    "street": "Обмеження за розкладом",
+    "lat": 47.92749,
+    "lon": 25.245757,
+    "radiusM": 120,
+    "reason": "OSM: no @ (Nov-Mar)"
+  },
+  {
+    "id": "osm-way-416711167",
+    "type": "REVERSIBLE_ONEWAY",
+    "street": "Комерційна вулиця",
+    "lat": 45.342008,
+    "lon": 28.836899,
+    "radiusM": 120,
+    "reason": "OSM: no @ (20:00-07:00)",
+    "schedule": {
+      "days": [],
+      "from": "20:00",
+      "to": "07:00"
+    }
+  },
+  {
+    "id": "osm-way-422821597",
+    "type": "CLOSED",
+    "street": "Обмеження за розкладом",
+    "lat": 48.245338,
+    "lon": 22.445123,
+    "radiusM": 120,
+    "reason": "OSM: no @ (19.00-07:00)"
+  },
+  {
+    "id": "osm-way-424813125",
+    "type": "CLOSED",
+    "street": "вулиця Просвіти",
+    "lat": 50.185207,
+    "lon": 27.059394,
+    "radiusM": 120,
+    "reason": "OSM: no @ (07:00-09:00)",
+    "schedule": {
+      "days": [],
+      "from": "07:00",
+      "to": "09:00"
+    }
+  },
+  {
+    "id": "osm-way-432821185",
+    "type": "REVERSIBLE_ONEWAY",
+    "street": "Дніпровський узвіз",
+    "lat": 50.442653,
+    "lon": 30.553667,
+    "radiusM": 120,
+    "reason": "OSM: yes @ (Mo-Fr 17:00-20:00; PH off); -1 @ (Mo-Fr 07:00-11:00; PH off)",
+    "schedule": {
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "from": "17:00",
+      "to": "20:00"
+    }
+  },
+  {
+    "id": "osm-way-440725189",
+    "type": "CLOSED",
+    "street": "Калічанська площа",
+    "lat": 49.234097,
+    "lon": 28.45859,
+    "radiusM": 120,
+    "reason": "OSM: destination @ (06:00-22:00)",
+    "schedule": {
+      "days": [],
+      "from": "06:00",
+      "to": "22:00"
+    }
+  },
+  {
+    "id": "osm-way-457458685",
+    "type": "CLOSED",
+    "street": "Обмеження за розкладом",
+    "lat": 48.245242,
+    "lon": 22.445264,
+    "radiusM": 120,
+    "reason": "OSM: no @ (19.00-07:00)"
+  },
+  {
+    "id": "osm-way-483082516",
+    "type": "CLOSED",
+    "street": "Ігорівська вулиця",
+    "lat": 50.459916,
+    "lon": 30.52245,
+    "radiusM": 120,
+    "reason": "OSM: no @ snow"
+  },
+  {
+    "id": "osm-way-483327640",
+    "type": "CLOSED",
+    "street": "Обмеження за розкладом",
+    "lat": 50.425687,
+    "lon": 30.56055,
+    "radiusM": 120,
+    "reason": "OSM: no @ snow"
+  },
+  {
+    "id": "osm-way-505948384",
+    "type": "REVERSIBLE_ONEWAY",
+    "street": "вулиця Леоніда Перфецького",
+    "lat": 49.813528,
+    "lon": 23.990405,
+    "radiusM": 120,
+    "reason": "OSM: no @ (18:00-09:00)",
+    "schedule": {
+      "days": [],
+      "from": "18:00",
+      "to": "09:00"
+    }
+  },
+  {
+    "id": "osm-way-505948385",
+    "type": "REVERSIBLE_ONEWAY",
+    "street": "вулиця Леоніда Перфецького",
+    "lat": 49.814631,
+    "lon": 23.98769,
+    "radiusM": 120,
+    "reason": "OSM: no @ (18:00-09:00)",
+    "schedule": {
+      "days": [],
+      "from": "18:00",
+      "to": "09:00"
+    }
+  },
+  {
+    "id": "osm-way-511762255",
+    "type": "REVERSIBLE_ONEWAY",
+    "street": "Камʼянецька вулиця",
+    "lat": 49.425926,
+    "lon": 26.978983,
+    "radiusM": 120,
+    "reason": "OSM: yes @ (06:00-22:00)",
+    "schedule": {
+      "days": [],
+      "from": "06:00",
+      "to": "22:00"
+    }
+  },
+  {
+    "id": "osm-way-534109853",
+    "type": "CLOSED",
+    "street": "Обмеження за розкладом",
+    "lat": 48.164536,
+    "lon": 22.572252,
+    "radiusM": 120,
+    "reason": "OSM: delivery @ no"
+  },
+  {
+    "id": "osm-way-597972029",
+    "type": "REVERSIBLE_ONEWAY",
+    "street": "Камʼянецька вулиця",
+    "lat": 49.418611,
+    "lon": 26.97532,
+    "radiusM": 120,
+    "reason": "OSM: yes @ (06:00-22:00)",
+    "schedule": {
+      "days": [],
+      "from": "06:00",
+      "to": "22:00"
+    }
+  },
+  {
+    "id": "osm-way-600764306",
+    "type": "REVERSIBLE_ONEWAY",
+    "street": "Камʼянецька вулиця",
+    "lat": 49.420313,
+    "lon": 26.97625,
+    "radiusM": 120,
+    "reason": "OSM: yes @ (06:00-22:00)",
+    "schedule": {
+      "days": [],
+      "from": "06:00",
+      "to": "22:00"
+    }
+  },
+  {
+    "id": "osm-way-600764312",
+    "type": "REVERSIBLE_ONEWAY",
+    "street": "Камʼянецька вулиця",
+    "lat": 49.42241,
+    "lon": 26.977298,
+    "radiusM": 120,
+    "reason": "OSM: yes @ (06:00-22:00)",
+    "schedule": {
+      "days": [],
+      "from": "06:00",
+      "to": "22:00"
+    }
+  },
+  {
+    "id": "osm-way-616112504",
+    "type": "CLOSED",
+    "street": "Калічанська площа",
+    "lat": 49.233975,
+    "lon": 28.458549,
+    "radiusM": 120,
+    "reason": "OSM: destination @ (06:00-22:00)",
+    "schedule": {
+      "days": [],
+      "from": "06:00",
+      "to": "22:00"
+    }
+  },
+  {
+    "id": "osm-way-616413452",
+    "type": "REVERSIBLE_ONEWAY",
+    "street": "вулиця Христофора Колумба",
+    "lat": 49.837182,
+    "lon": 24.067685,
+    "radiusM": 120,
+    "reason": "OSM: yes @ (23:00-14:00); -1 @ (14:00 - 23:00)",
+    "schedule": {
+      "days": [],
+      "from": "23:00",
+      "to": "14:00"
+    }
+  },
+  {
+    "id": "osm-way-623071801",
+    "type": "REVERSIBLE_ONEWAY",
+    "street": "вулиця Січових Стрільців",
+    "lat": 49.353468,
+    "lon": 23.498029,
+    "radiusM": 120,
+    "reason": "OSM: no @ 18:00-08:00",
+    "schedule": {
+      "days": [],
+      "from": "18:00",
+      "to": "08:00"
+    }
+  },
+  {
+    "id": "osm-way-655142475",
+    "type": "CLOSED",
+    "street": "Черкаська вулиця",
+    "lat": 50.469056,
+    "lon": 30.421649,
+    "radiusM": 120,
+    "reason": "OSM: no @ snow"
+  },
+  {
+    "id": "osm-way-659581011",
+    "type": "CLOSED",
+    "street": "Обмеження за розкладом",
+    "lat": 50.435573,
+    "lon": 30.562979,
+    "radiusM": 120,
+    "reason": "OSM: no @ (Mo-Fr 17:00-20:00; PH off)",
+    "schedule": {
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "from": "17:00",
+      "to": "20:00"
+    }
+  },
+  {
+    "id": "osm-way-668918520",
+    "type": "CLOSED",
+    "street": "Калічанська площа",
+    "lat": 49.234085,
+    "lon": 28.45804,
+    "radiusM": 120,
+    "reason": "OSM: destination @ (06:00-22:00)",
+    "schedule": {
+      "days": [],
+      "from": "06:00",
+      "to": "22:00"
+    }
+  },
+  {
+    "id": "osm-way-696369125",
+    "type": "REVERSIBLE_ONEWAY",
+    "street": "вулиця Андрія Новака",
+    "lat": 48.441563,
+    "lon": 22.727818,
+    "radiusM": 120,
+    "reason": "OSM: no @ (00:00-08:00,18:00-24:00)",
+    "schedule": {
+      "days": [],
+      "from": "00:00",
+      "to": "08:00"
+    }
+  },
+  {
+    "id": "osm-way-761075613",
+    "type": "REVERSIBLE_ONEWAY",
+    "street": "Воробʼївська набережна",
+    "lat": 51.051066,
+    "lon": 31.892355,
+    "radiusM": 120,
+    "reason": "OSM: yes @ (08:00-14:00)",
+    "schedule": {
+      "days": [],
+      "from": "08:00",
+      "to": "14:00"
+    }
+  },
+  {
+    "id": "osm-way-762273534",
+    "type": "CLOSED",
+    "street": "вулиця Ярослава Мудрого",
+    "lat": 50.293015,
+    "lon": 26.856191,
+    "radiusM": 120,
+    "reason": "OSM: no @ (Tu-Su 08:00-14:00)",
+    "schedule": {
+      "days": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "from": "08:00",
+      "to": "14:00"
+    }
+  },
+  {
+    "id": "osm-way-764135628",
+    "type": "CLOSED",
+    "street": "Обмеження за розкладом",
+    "lat": 48.245284,
+    "lon": 22.445201,
+    "radiusM": 120,
+    "reason": "OSM: no @ (19.00-07:00)"
+  },
+  {
+    "id": "osm-way-765645938",
+    "type": "REVERSIBLE_ONEWAY",
+    "street": "вулиця Леоніда Перфецького",
+    "lat": 49.814654,
+    "lon": 23.987538,
+    "radiusM": 120,
+    "reason": "OSM: no @ (18:00-09:00)",
+    "schedule": {
+      "days": [],
+      "from": "18:00",
+      "to": "09:00"
+    }
+  },
+  {
+    "id": "osm-way-765645939",
+    "type": "REVERSIBLE_ONEWAY",
+    "street": "вулиця Леоніда Перфецького",
+    "lat": 49.813274,
+    "lon": 23.991062,
+    "radiusM": 120,
+    "reason": "OSM: yes @ (09:00-18:00)",
+    "schedule": {
+      "days": [],
+      "from": "09:00",
+      "to": "18:00"
+    }
+  },
+  {
+    "id": "osm-way-767868466",
+    "type": "CLOSED",
+    "street": "Олегівська вулиця",
+    "lat": 50.465405,
+    "lon": 30.503567,
+    "radiusM": 120,
+    "reason": "OSM: no @ snow"
+  },
+  {
+    "id": "osm-way-815012864",
+    "type": "REVERSIBLE_ONEWAY",
+    "street": "вулиця Генерала Капустянського",
+    "lat": 48.409753,
+    "lon": 35.066983,
+    "radiusM": 120,
+    "reason": "OSM: yes @ (7:30-09:30)",
+    "schedule": {
+      "days": [],
+      "from": "7:30",
+      "to": "09:30"
+    }
+  },
+  {
+    "id": "osm-way-821487376",
+    "type": "CLOSED",
+    "street": "Дніпровський узвіз",
+    "lat": 50.435899,
+    "lon": 30.562557,
+    "radiusM": 120,
+    "reason": "OSM: no @ (Mo-Fr 17:00-20:00; PH off)",
+    "schedule": {
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "from": "17:00",
+      "to": "20:00"
+    }
+  },
+  {
+    "id": "osm-way-821487379",
+    "type": "CLOSED",
+    "street": "Дніпровський узвіз",
+    "lat": 50.436067,
+    "lon": 30.562371,
+    "radiusM": 120,
+    "reason": "OSM: no @ (Mo-Fr 17:00-20:00; PH off)",
+    "schedule": {
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "from": "17:00",
+      "to": "20:00"
+    }
+  },
+  {
+    "id": "osm-way-864740521",
+    "type": "REVERSIBLE_ONEWAY",
+    "street": "вулиця Рожошкерт",
+    "lat": 48.207053,
+    "lon": 22.639024,
+    "radiusM": 120,
+    "reason": "OSM: no @ (00:00-08:00,15:00-24:00)",
+    "schedule": {
+      "days": [],
+      "from": "00:00",
+      "to": "08:00"
+    }
+  },
+  {
+    "id": "osm-way-875625146",
+    "type": "CLOSED",
+    "street": "вулиця Ярослава Мудрого",
+    "lat": 50.293072,
+    "lon": 26.856159,
+    "radiusM": 120,
+    "reason": "OSM: no @ (Tu-Su 08:00-14:00)",
+    "schedule": {
+      "days": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "from": "08:00",
+      "to": "14:00"
+    }
+  },
+  {
+    "id": "osm-way-877675270",
+    "type": "CLOSED",
+    "street": "Обмеження за розкладом",
+    "lat": 47.928278,
+    "lon": 25.244711,
+    "radiusM": 120,
+    "reason": "OSM: no @ (Nov-Mar)"
+  },
+  {
+    "id": "osm-way-877675271",
+    "type": "CLOSED",
+    "street": "Обмеження за розкладом",
+    "lat": 47.928657,
+    "lon": 25.244408,
+    "radiusM": 120,
+    "reason": "OSM: no @ (Nov-Mar)"
+  },
+  {
+    "id": "osm-way-877675272",
+    "type": "CLOSED",
+    "street": "Обмеження за розкладом",
+    "lat": 47.92903,
+    "lon": 25.244175,
+    "radiusM": 120,
+    "reason": "OSM: no @ (Nov-Mar)"
+  },
+  {
+    "id": "osm-way-877675273",
+    "type": "CLOSED",
+    "street": "Обмеження за розкладом",
+    "lat": 47.929556,
+    "lon": 25.243425,
+    "radiusM": 120,
+    "reason": "OSM: no @ (Nov-Mar)"
+  },
+  {
+    "id": "osm-way-877675274",
+    "type": "CLOSED",
+    "street": "Обмеження за розкладом",
+    "lat": 47.932671,
+    "lon": 25.239524,
+    "radiusM": 120,
+    "reason": "OSM: no @ (Nov-Mar)"
+  },
+  {
+    "id": "osm-way-877675276",
+    "type": "CLOSED",
+    "street": "Обмеження за розкладом",
+    "lat": 47.943812,
+    "lon": 25.226613,
+    "radiusM": 120,
+    "reason": "OSM: no @ (Nov-Mar)"
+  },
+  {
+    "id": "osm-way-877675277",
+    "type": "CLOSED",
+    "street": "Обмеження за розкладом",
+    "lat": 47.952278,
+    "lon": 25.227524,
+    "radiusM": 120,
+    "reason": "OSM: no @ (Nov-Mar)"
+  },
+  {
+    "id": "osm-way-877675278",
+    "type": "CLOSED",
+    "street": "Обмеження за розкладом",
+    "lat": 47.956498,
+    "lon": 25.243439,
+    "radiusM": 120,
+    "reason": "OSM: no @ (Nov-Mar)"
+  },
+  {
+    "id": "osm-way-906221181",
+    "type": "CLOSED",
+    "street": "Смородинський узвіз",
+    "lat": 50.475702,
+    "lon": 30.478944,
+    "radiusM": 120,
+    "reason": "OSM: no @ snow"
+  },
+  {
+    "id": "osm-way-956286178",
+    "type": "REVERSIBLE_ONEWAY",
+    "street": "Паркова вулиця",
+    "lat": 48.724899,
+    "lon": 37.603318,
+    "radiusM": 120,
+    "reason": "OSM: yes @ (08:00-15:00)",
+    "schedule": {
+      "days": [],
+      "from": "08:00",
+      "to": "15:00"
+    }
+  },
+  {
+    "id": "osm-way-978339500",
+    "type": "CLOSED",
+    "street": "Соборна вулиця",
+    "lat": 49.234166,
+    "lon": 28.459771,
+    "radiusM": 120,
+    "reason": "OSM: destination @ (06:00-22:00)",
+    "schedule": {
+      "days": [],
+      "from": "06:00",
+      "to": "22:00"
+    }
+  },
+  {
+    "id": "osm-way-1009375669",
+    "type": "REVERSIBLE_ONEWAY",
+    "street": "площа Андрія Первозваного",
+    "lat": 50.443303,
+    "lon": 30.551917,
+    "radiusM": 120,
+    "reason": "OSM: yes @ (Mo-Fr 17:00-20:00; PH off); -1 @ (Mo-Fr 07:00-11:00; PH off)",
+    "schedule": {
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "from": "17:00",
+      "to": "20:00"
+    }
+  },
+  {
+    "id": "osm-way-1022904115",
+    "type": "REVERSIBLE_ONEWAY",
+    "street": "вулиця Анни Ахматової",
+    "lat": 46.404886,
+    "lon": 30.741017,
+    "radiusM": 120,
+    "reason": "OSM: yes @ (Mo-Fr 08:00-09:00)",
+    "schedule": {
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "from": "08:00",
+      "to": "09:00"
+    }
+  },
+  {
+    "id": "osm-way-1065877422",
+    "type": "REVERSIBLE_ONEWAY",
+    "street": "Камʼянецька вулиця",
+    "lat": 49.418182,
+    "lon": 26.975081,
+    "radiusM": 120,
+    "reason": "OSM: yes @ (06:00-22:00)",
+    "schedule": {
+      "days": [],
+      "from": "06:00",
+      "to": "22:00"
+    }
+  },
+  {
+    "id": "osm-way-1070513804",
+    "type": "REVERSIBLE_ONEWAY",
+    "street": "Камʼянецька вулиця",
+    "lat": 49.419096,
+    "lon": 26.97559,
+    "radiusM": 120,
+    "reason": "OSM: yes @ (06:00-22:00)",
+    "schedule": {
+      "days": [],
+      "from": "06:00",
+      "to": "22:00"
+    }
+  },
+  {
+    "id": "osm-way-1081352467",
+    "type": "REVERSIBLE_ONEWAY",
+    "street": "Камʼянецька вулиця",
+    "lat": 49.42086,
+    "lon": 26.976545,
+    "radiusM": 120,
+    "reason": "OSM: yes @ (06:00-22:00)",
+    "schedule": {
+      "days": [],
+      "from": "06:00",
+      "to": "22:00"
+    }
+  },
+  {
+    "id": "osm-way-1220208797",
+    "type": "REVERSIBLE_ONEWAY",
+    "street": "Камʼянецька вулиця",
+    "lat": 49.419177,
+    "lon": 26.975635,
+    "radiusM": 120,
+    "reason": "OSM: yes @ (06:00-22:00)",
+    "schedule": {
+      "days": [],
+      "from": "06:00",
+      "to": "22:00"
+    }
+  },
+  {
+    "id": "osm-way-1220208798",
+    "type": "REVERSIBLE_ONEWAY",
+    "street": "Камʼянецька вулиця",
+    "lat": 49.419027,
+    "lon": 26.975551,
+    "radiusM": 120,
+    "reason": "OSM: yes @ (06:00-22:00)",
+    "schedule": {
+      "days": [],
+      "from": "06:00",
+      "to": "22:00"
+    }
+  },
+  {
+    "id": "osm-way-1220208799",
+    "type": "REVERSIBLE_ONEWAY",
+    "street": "Камʼянецька вулиця",
+    "lat": 49.419454,
+    "lon": 26.975786,
+    "radiusM": 120,
+    "reason": "OSM: yes @ (06:00-22:00)",
+    "schedule": {
+      "days": [],
+      "from": "06:00",
+      "to": "22:00"
+    }
+  },
+  {
+    "id": "osm-way-1220208800",
+    "type": "REVERSIBLE_ONEWAY",
+    "street": "Камʼянецька вулиця",
+    "lat": 49.419855,
+    "lon": 26.976002,
+    "radiusM": 120,
+    "reason": "OSM: yes @ (06:00-22:00)",
+    "schedule": {
+      "days": [],
+      "from": "06:00",
+      "to": "22:00"
+    }
+  },
+  {
+    "id": "osm-way-1220208803",
+    "type": "REVERSIBLE_ONEWAY",
+    "street": "Камʼянецька вулиця",
+    "lat": 49.421062,
+    "lon": 26.976643,
+    "radiusM": 120,
+    "reason": "OSM: yes @ (06:00-22:00)",
+    "schedule": {
+      "days": [],
+      "from": "06:00",
+      "to": "22:00"
+    }
+  },
+  {
+    "id": "osm-way-1220208804",
+    "type": "REVERSIBLE_ONEWAY",
+    "street": "Камʼянецька вулиця",
+    "lat": 49.421501,
+    "lon": 26.976856,
+    "radiusM": 120,
+    "reason": "OSM: yes @ (06:00-22:00)",
+    "schedule": {
+      "days": [],
+      "from": "06:00",
+      "to": "22:00"
+    }
+  },
+  {
+    "id": "osm-way-1220208805",
+    "type": "REVERSIBLE_ONEWAY",
+    "street": "Камʼянецька вулиця",
+    "lat": 49.421754,
+    "lon": 26.976979,
+    "radiusM": 120,
+    "reason": "OSM: yes @ (06:00-22:00)",
+    "schedule": {
+      "days": [],
+      "from": "06:00",
+      "to": "22:00"
+    }
+  },
+  {
+    "id": "osm-way-1220208806",
+    "type": "REVERSIBLE_ONEWAY",
+    "street": "Камʼянецька вулиця",
+    "lat": 49.422933,
+    "lon": 26.977548,
+    "radiusM": 120,
+    "reason": "OSM: yes @ (06:00-22:00)",
+    "schedule": {
+      "days": [],
+      "from": "06:00",
+      "to": "22:00"
+    }
+  },
+  {
+    "id": "osm-way-1220208807",
+    "type": "REVERSIBLE_ONEWAY",
+    "street": "Камʼянецька вулиця",
+    "lat": 49.424381,
+    "lon": 26.978222,
+    "radiusM": 120,
+    "reason": "OSM: yes @ (06:00-22:00)",
+    "schedule": {
+      "days": [],
+      "from": "06:00",
+      "to": "22:00"
+    }
+  },
+  {
+    "id": "osm-way-1220208808",
+    "type": "REVERSIBLE_ONEWAY",
+    "street": "Камʼянецька вулиця",
+    "lat": 49.425281,
+    "lon": 26.978647,
+    "radiusM": 120,
+    "reason": "OSM: yes @ (06:00-22:00)",
+    "schedule": {
+      "days": [],
+      "from": "06:00",
+      "to": "22:00"
+    }
+  },
+  {
+    "id": "osm-way-1285105203",
+    "type": "CLOSED",
+    "street": "Обмеження за розкладом",
+    "lat": 50.425946,
+    "lon": 30.560324,
+    "radiusM": 120,
+    "reason": "OSM: no @ snow"
+  },
+  {
+    "id": "osm-way-1324097460",
+    "type": "REVERSIBLE_ONEWAY",
+    "street": "алея Магдебурзького права",
+    "lat": 50.451548,
+    "lon": 30.531887,
+    "radiusM": 120,
+    "reason": "OSM: yes @ (Mo-Fr 17:00-20:00; PH off); -1 @ (Mo-Fr 07:00-11:00; PH off)",
+    "schedule": {
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "from": "17:00",
+      "to": "20:00"
+    }
+  },
+  {
+    "id": "osm-way-1384650796",
+    "type": "CLOSED",
+    "street": "Обмеження за розкладом",
+    "lat": 48.745272,
+    "lon": 26.606383,
+    "radiusM": 120,
+    "reason": "OSM: yes @ (employees; customers; delivery)"
+  },
+  {
+    "id": "osm-way-1411746999",
+    "type": "REVERSIBLE_ONEWAY",
+    "street": "Дніпровський узвіз",
+    "lat": 50.436489,
+    "lon": 30.56205,
+    "radiusM": 120,
+    "reason": "OSM: yes @ (Mo-Fr 17:00-20:00; PH off); -1 @ (Mo-Fr 07:00-11:00; PH off)",
+    "schedule": {
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "from": "17:00",
+      "to": "20:00"
+    }
+  },
+  {
+    "id": "osm-way-1411747000",
+    "type": "REVERSIBLE_ONEWAY",
+    "street": "Дніпровський узвіз",
+    "lat": 50.441842,
+    "lon": 30.555049,
+    "radiusM": 120,
+    "reason": "OSM: yes @ (Mo-Fr 17:00-20:00; PH off); -1 @ (Mo-Fr 07:00-11:00; PH off)",
+    "schedule": {
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "from": "17:00",
+      "to": "20:00"
+    }
+  },
+  {
+    "id": "osm-way-1467279494",
+    "type": "REVERSIBLE_ONEWAY",
+    "street": "Паркова дорога",
+    "lat": 50.45179,
+    "lon": 30.536229,
+    "radiusM": 120,
+    "reason": "OSM: yes @ (Mo-Fr 17:00-20:00; PH off); -1 @ (Mo-Fr 07:00-11:00; PH off)",
+    "schedule": {
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "from": "17:00",
+      "to": "20:00"
+    }
+  },
+  {
+    "id": "osm-way-1467279495",
+    "type": "REVERSIBLE_ONEWAY",
+    "street": "Паркова дорога",
+    "lat": 50.450504,
+    "lon": 30.538409,
+    "radiusM": 120,
+    "reason": "OSM: yes @ (Mo-Fr 17:00-20:00; PH off); -1 @ (Mo-Fr 07:00-11:00; PH off)",
+    "schedule": {
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "from": "17:00",
+      "to": "20:00"
+    }
+  },
+  {
+    "id": "osm-way-1467279496",
+    "type": "REVERSIBLE_ONEWAY",
+    "street": "Паркова дорога",
+    "lat": 50.449285,
+    "lon": 30.539723,
+    "radiusM": 120,
+    "reason": "OSM: yes @ (Mo-Fr 17:00-20:00; PH off); -1 @ (Mo-Fr 07:00-11:00; PH off)",
+    "schedule": {
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "from": "17:00",
+      "to": "20:00"
+    }
+  },
+  {
+    "id": "osm-way-1467279497",
+    "type": "REVERSIBLE_ONEWAY",
+    "street": "Паркова дорога",
+    "lat": 50.448922,
+    "lon": 30.540185,
+    "radiusM": 120,
+    "reason": "OSM: yes @ (Mo-Fr 17:00-20:00; PH off); -1 @ (Mo-Fr 07:00-11:00; PH off)",
+    "schedule": {
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "from": "17:00",
+      "to": "20:00"
+    }
+  },
+  {
+    "id": "osm-way-1467279498",
+    "type": "REVERSIBLE_ONEWAY",
+    "street": "Паркова дорога",
+    "lat": 50.448773,
+    "lon": 30.540514,
+    "radiusM": 120,
+    "reason": "OSM: yes @ (Mo-Fr 17:00-20:00; PH off); -1 @ (Mo-Fr 07:00-11:00; PH off)",
+    "schedule": {
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "from": "17:00",
+      "to": "20:00"
+    }
+  },
+  {
+    "id": "osm-way-1467279499",
+    "type": "REVERSIBLE_ONEWAY",
+    "street": "Паркова дорога",
+    "lat": 50.448612,
+    "lon": 30.540917,
+    "radiusM": 120,
+    "reason": "OSM: yes @ (Mo-Fr 17:00-20:00; PH off); -1 @ (Mo-Fr 07:00-11:00; PH off)",
+    "schedule": {
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "from": "17:00",
+      "to": "20:00"
+    }
+  },
+  {
+    "id": "osm-way-1467279500",
+    "type": "REVERSIBLE_ONEWAY",
+    "street": "Паркова дорога",
+    "lat": 50.448749,
+    "lon": 30.540571,
+    "radiusM": 120,
+    "reason": "OSM: yes @ (Mo-Fr 17:00-20:00; PH off); -1 @ (Mo-Fr 07:00-11:00; PH off)",
+    "schedule": {
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "from": "17:00",
+      "to": "20:00"
+    }
+  },
+  {
+    "id": "osm-way-1467279503",
+    "type": "REVERSIBLE_ONEWAY",
+    "street": "Паркова дорога",
+    "lat": 50.447563,
+    "lon": 30.542825,
+    "radiusM": 120,
+    "reason": "OSM: yes @ (Mo-Fr 17:00-20:00; PH off); -1 @ (Mo-Fr 07:00-11:00; PH off)",
+    "schedule": {
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "from": "17:00",
+      "to": "20:00"
+    }
+  },
+  {
+    "id": "osm-way-1485351781",
+    "type": "CLOSED",
+    "street": "Воздвиженська вулиця",
+    "lat": 50.461938,
+    "lon": 30.508758,
+    "radiusM": 120,
+    "reason": "OSM: no @ (Sep 18 2026-Sep 25 2026)"
+  },
+  {
+    "id": "osm-way-1492568751",
+    "type": "CLOSED",
+    "street": "Курганівська вулиця",
+    "lat": 50.419628,
+    "lon": 30.550499,
+    "radiusM": 120,
+    "reason": "OSM: no @ snow"
+  },
+  {
+    "id": "osm-way-1492568752",
+    "type": "CLOSED",
+    "street": "Курганівська вулиця",
+    "lat": 50.420308,
+    "lon": 30.550272,
+    "radiusM": 120,
+    "reason": "OSM: no @ snow"
+  },
+  {
+    "id": "osm-way-1502858643",
+    "type": "REVERSIBLE_ONEWAY",
+    "street": "Паркова дорога",
+    "lat": 50.446529,
+    "lon": 30.544941,
+    "radiusM": 120,
+    "reason": "OSM: yes @ (Mo-Fr 17:00-20:00; PH off); -1 @ (Mo-Fr 07:00-11:00; PH off)",
+    "schedule": {
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "from": "17:00",
+      "to": "20:00"
+    }
+  },
+  {
+    "id": "osm-way-1502858645",
+    "type": "REVERSIBLE_ONEWAY",
+    "street": "Паркова дорога",
+    "lat": 50.446323,
+    "lon": 30.545516,
+    "radiusM": 120,
+    "reason": "OSM: yes @ (Mo-Fr 17:00-20:00; PH off); -1 @ (Mo-Fr 07:00-11:00; PH off)",
+    "schedule": {
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "from": "17:00",
+      "to": "20:00"
+    }
+  },
+  {
+    "id": "osm-way-1502858646",
+    "type": "REVERSIBLE_ONEWAY",
+    "street": "Паркова дорога",
+    "lat": 50.446181,
+    "lon": 30.545918,
+    "radiusM": 120,
+    "reason": "OSM: yes @ (Mo-Fr 17:00-20:00; PH off); -1 @ (Mo-Fr 07:00-11:00; PH off)",
+    "schedule": {
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "from": "17:00",
+      "to": "20:00"
+    }
+  },
+  {
+    "id": "osm-way-1503262681",
+    "type": "REVERSIBLE_ONEWAY",
+    "street": "Паркова дорога",
+    "lat": 50.445842,
+    "lon": 30.546627,
+    "radiusM": 120,
+    "reason": "OSM: yes @ (Mo-Fr 17:00-20:00; PH off); -1 @ (Mo-Fr 07:00-11:00; PH off)",
+    "schedule": {
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "from": "17:00",
+      "to": "20:00"
+    }
+  },
+  {
+    "id": "osm-way-1503262682",
+    "type": "REVERSIBLE_ONEWAY",
+    "street": "Паркова дорога",
+    "lat": 50.444232,
+    "lon": 30.549153,
+    "radiusM": 120,
+    "reason": "OSM: yes @ (Mo-Fr 17:00-20:00; PH off); -1 @ (Mo-Fr 07:00-11:00; PH off)",
+    "schedule": {
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "from": "17:00",
+      "to": "20:00"
+    }
+  },
+  {
+    "id": "osm-way-1531883183",
+    "type": "CLOSED",
+    "street": "Соборна вулиця",
+    "lat": 49.232944,
+    "lon": 28.46906,
+    "radiusM": 120,
+    "reason": "OSM: destination @ (06:00-22:00)",
+    "schedule": {
+      "days": [],
+      "from": "06:00",
+      "to": "22:00"
+    }
+  },
+  {
+    "id": "osm-way-1531883184",
+    "type": "CLOSED",
+    "street": "Соборна вулиця",
+    "lat": 49.233044,
+    "lon": 28.468467,
+    "radiusM": 120,
+    "reason": "OSM: destination @ (06:00-22:00)",
+    "schedule": {
+      "days": [],
+      "from": "06:00",
+      "to": "22:00"
+    }
+  },
+  {
+    "id": "osm-way-1531883186",
+    "type": "CLOSED",
+    "street": "Соборна вулиця",
+    "lat": 49.23336,
+    "lon": 28.466575,
+    "radiusM": 120,
+    "reason": "OSM: destination @ (06:00-22:00)",
+    "schedule": {
+      "days": [],
+      "from": "06:00",
+      "to": "22:00"
+    }
+  },
+  {
+    "id": "osm-way-1531883187",
+    "type": "CLOSED",
+    "street": "Соборна вулиця",
+    "lat": 49.233677,
+    "lon": 28.464688,
+    "radiusM": 120,
+    "reason": "OSM: destination @ (06:00-22:00)",
+    "schedule": {
+      "days": [],
+      "from": "06:00",
+      "to": "22:00"
+    }
+  },
+  {
+    "id": "osm-way-1539025432",
+    "type": "CLOSED",
+    "street": "Соборна вулиця",
+    "lat": 49.233526,
+    "lon": 28.46558,
+    "radiusM": 120,
+    "reason": "OSM: destination @ (06:00-22:00)",
+    "schedule": {
+      "days": [],
+      "from": "06:00",
+      "to": "22:00"
+    }
+  },
+  {
+    "id": "osm-way-1546486500",
+    "type": "CLOSED",
+    "street": "Смородинський узвіз",
+    "lat": 50.476615,
+    "lon": 30.479259,
+    "radiusM": 120,
+    "reason": "OSM: no @ snow"
+  },
+  {
+    "id": "osm-way-1546486501",
+    "type": "CLOSED",
+    "street": "Смородинський узвіз",
+    "lat": 50.476133,
+    "lon": 30.478868,
+    "radiusM": 120,
+    "reason": "OSM: no @ snow"
+  },
+  {
+    "id": "osm-way-1566723068",
+    "type": "CLOSED",
+    "street": "Кловський узвіз",
+    "lat": 50.436544,
+    "lon": 30.541743,
+    "radiusM": 120,
+    "reason": "OSM: no @ snow"
+  },
+  {
+    "id": "osm-way-1579999830",
+    "type": "CLOSED",
+    "street": "Обмеження за розкладом",
+    "lat": 48.931498,
+    "lon": 24.794005,
+    "radiusM": 120,
+    "reason": "OSM: no @ (Apr-Nov)"
+  },
+  {
+    "id": "osm-way-1590530273",
+    "type": "CLOSED",
+    "street": "Обмеження за розкладом",
+    "lat": 48.922774,
+    "lon": 24.815457,
+    "radiusM": 120,
+    "reason": "OSM: no @ (Apr - Nov)"
+  },
+  {
+    "id": "osm-way-1590616972",
+    "type": "CLOSED",
+    "street": "Обмеження за розкладом",
+    "lat": 48.91718,
+    "lon": 24.760233,
+    "radiusM": 120,
+    "reason": "OSM: no @ (Apr 15-Oct 15)"
+  },
+  {
+    "id": "osm-way-1593402296",
+    "type": "CLOSED",
+    "street": "Європейська площа",
+    "lat": 46.487192,
+    "lon": 30.739478,
+    "radiusM": 120,
+    "reason": "OSM: private @ (Sa - Su)",
+    "schedule": {
+      "days": [
+        6,
+        7
+      ],
+      "from": "00:00",
+      "to": "23:59"
+    }
+  },
+  {
+    "id": "osm-way-1593402297",
+    "type": "CLOSED",
+    "street": "Європейська вулиця",
+    "lat": 46.487859,
+    "lon": 30.740692,
+    "radiusM": 120,
+    "reason": "OSM: private @ (Sa - Su)",
+    "schedule": {
+      "days": [
+        6,
+        7
+      ],
+      "from": "00:00",
+      "to": "23:59"
+    }
+  }
+]
